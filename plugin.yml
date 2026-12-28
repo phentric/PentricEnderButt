@@ -1,0 +1,29 @@
+name: PentricEB
+version: 1.0.0
+main: pentriceb.Main
+author: Pentric
+description: PentricEB - launch yourself in enabled worlds.
+commands:
+  pentriceb:
+    description: Shows the PentricEB help message
+    usage: /pentriceb [reload]
+    aliases:
+      - eb
+      - peb
+      - enderbutt
+  pentricebreload:
+    description: Reloads the PentricEB config
+    usage: /pentricebreload
+    aliases:
+      - pebreload
+      - enderbuttreload
+permissions:
+  pentriceb.command:
+    description: Allows using /pentriceb
+    default: true
+  pentriceb.reload:
+    description: Allows using /pentricebreload
+    default: op
+  pentriceb.cooldown.bypass:
+    description: Bypass the EnderButt cooldown (only works when cooldown-bypass-permission is true in config.yml)
+    default: false
