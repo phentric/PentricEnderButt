@@ -1,0 +1,62 @@
+# ======================================
+# PentricEB - Configuration File
+# ======================================
+
+# Worlds where the EnderButt works AND is given automatically on join / world entry.
+# Leave the list empty to enable ALL worlds.
+enabled-worlds:
+  - world
+
+# Inventory slot the EnderButt is placed into when a player joins or enters an enabled world.
+# Hotbar slots are 0-indexed:
+#   0 = 1st hotbar slot, 1 = 2nd hotbar slot, 2 = 3rd hotbar slot, ..., 8 = 9th hotbar slot
+slot: 2
+
+item:
+  name: "&b&lEnderButt"
+  lore:
+    - "&7Right click to launch yourself!"
+
+# Launch strength: your look direction multiplied by this value.
+multiplier: 2
+# Extra upward push added to the launch (0 = none).
+vertical-boost: 0.0
+
+# Cooldown between uses of the EnderButt, in seconds. Set to 0 to disable the cooldown.
+cooldown: 5
+# Message shown when trying to use the EnderButt while on cooldown. %time% = seconds remaining.
+cooldown-message: "&cYou must wait &6%time% &cseconds before using the EnderButt again."
+# Also show the cooldown message above the hotbar (action bar)?
+cooldown-actionbar: true
+# Play a sound when trying to use the EnderButt while on cooldown?
+cooldown-sound: true
+# Allow players with the permission "pentriceb.cooldown.bypass" to ignore the cooldown.
+# Keep this false unless you really need it: if your permissions plugin gives "*" to ops
+# (LuckPerms etc.), enabling this would let those players bypass the cooldown.
+cooldown-bypass-permission: false
+# Log a console line each time a player uses the EnderButt (helps confirm the cooldown is active).
+cooldown-debug-log: true
+
+# Sound played when launching.
+shouldSound: true
+sound: ENDERMAN_TELEPORT
+pitchSound: 1.0
+volumeSound: 1.0
+
+# Message shown when a player lacks a command permission.
+nopermissions: "&cYou don't have permission"
+
+# Help shown when a player runs /pentriceb (or its aliases /peb, /eb, /enderbutt).
+# Placeholders: %worlds%, %slot%, %cooldown%
+help:
+  - "&8&m--------&r &b&lPentricEB &8&m--------"
+  - "&e/pentriceb &7- Show this help message"
+  - "&e/pentriceb reload &7- Reload the PentricEB config"
+  - "&e/pentricebreload &7- Also reloads the PentricEB config"
+  - "&7You get the &bEnderButt &7automatically in &e%worlds% &7(placed in your %slot%)."
+  - "&7Right-click it to launch yourself. Cooldown: &e%cooldown%s"
+  - "&8&m----------------------------"
+
+# Remove the EnderButt when the player leaves an enabled world?
+# It is given back automatically the next time they enter an enabled world.
+remove-on-leave: true
